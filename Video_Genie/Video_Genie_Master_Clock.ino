@@ -48,6 +48,7 @@ const uint8_t regs[][2] = {
 { 164, 0x00 },
 { 165, 0x00 },
 { 183, 0x92 }
+
 };
 
 void writeReg(uint8_t reg, uint8_t val) {
